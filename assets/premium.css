@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Pearl Smile · طبقة التحسين البصري (Premium layer)
+   ملف إضافي بيتحمّل بعد الستايل الداخلي لكل صفحة.
+   كل اللي هنا تنسيق فقط: مفيش أي عنصر بيتشال ومفيش أي وظيفة بتتغير.
+   ========================================================================== */
+
+:root{
+  --ink:#081d29;
+  --ink-2:#12303f;
+  --muted:#56707f;
+  --line:#dbe8f0;
+  --line-2:#c6dced;
+  --blue:#0b6f9c;
+  --blue-d:#08567a;
+  --blue-soft:#e9f4fa;
+  --sky:#2ea8cd;
+  --sky-soft:#e7f7fc;
+  --gold:#b98b4a;
+  --r:24px;
+  --r-sm:16px;
+  --shadow-s:0 2px 8px -4px rgba(8,29,41,.10);
+  --shadow:0 24px 60px -42px rgba(8,29,41,.55);
+  --shadow-lift:0 30px 70px -40px rgba(8,29,41,.45), 0 2px 6px -2px rgba(8,29,41,.06);
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ---------- typography rhythm ---------- */
+body{letter-spacing:.1px}
+h1,h2,h3{letter-spacing:-.4px;text-wrap:balance}
+h1{line-height:1.18}
+h2{line-height:1.28}
+p{text-wrap:pretty}
+.lead{font-size:1.03rem;line-height:1.85;color:var(--muted)}
+.eyebrow{letter-spacing:.9px;font-size:.78rem;text-transform:uppercase}
+.eyebrow::before{width:22px;height:2px;background:linear-gradient(90deg,var(--sky),var(--blue))}
+.sec{padding-block:clamp(52px,8vw,104px)}
+.sec-head{max-width:46rem;margin-bottom:clamp(28px,4vw,48px)}
+
+/* ---------- header ---------- */
+.head{background:rgba(255,255,255,.86);border-bottom:1px solid rgba(198,220,237,.7);box-shadow:0 1px 0 rgba(8,29,41,.02)}
+.head-in{padding-block:12px}
+.brand-text strong{font-size:1.06rem;letter-spacing:-.2px}
+.brand-text small{letter-spacing:1.6px;font-size:.62rem}
+.nav{gap:20px}
+.nav a{font-size:.88rem;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.nav a.on{border-bottom-width:2px}
+
+/* ---------- buttons ---------- */
+.btn{transition:transform .22s var(--ease),background-color .22s var(--ease),border-color .22s var(--ease),box-shadow .22s var(--ease),color .22s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -16px rgba(11,111,156,.75)}
+.btn:active{transform:translateY(0)}
+.btn-blue{background:linear-gradient(180deg,#0f7dab,var(--blue));box-shadow:0 10px 24px -18px rgba(11,111,156,.9)}
+.btn-blue:hover{background:linear-gradient(180deg,#1189ba,var(--blue-d))}
+.btn-wa{background:linear-gradient(180deg,#22b25c,#1a9a4d);box-shadow:0 10px 24px -18px rgba(26,154,77,.9)}
+.btn-ghost{background:#fff;border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue);background:#fff}
+.btn:focus-visible,.nav a:focus-visible,.card:focus-visible{outline:3px solid rgba(46,168,205,.45);outline-offset:3px}
+
+/* ---------- cards ---------- */
+.card{border-radius:var(--r);border-color:var(--line);box-shadow:var(--shadow-s);transition:transform .28s var(--ease),border-color .28s var(--ease),box-shadow .28s var(--ease)}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--line-2);box-shadow:var(--shadow-lift)}
+.card h3{font-size:1.06rem;letter-spacing:-.2px}
+.card p{color:var(--muted);line-height:1.8}
+.card .ic{border-radius:14px;box-shadow:inset 0 0 0 1px rgba(198,220,237,.6)}
+.card .more{font-weight:700;color:var(--blue);font-size:.88rem}
+.card .more::after{content:" ←";transition:margin-inline-start .22s var(--ease)}
+.card:hover .more::after{margin-inline-start:4px}
+[dir="ltr"] .card .more::after{content:" →"}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,#f2fafd 0%,#fbfeff 55%,#fff 100%)}
+.hero h1{letter-spacing:-.8px}
+.hero .lead{font-size:1.06rem}
+.hero-card{border-radius:26px;box-shadow:0 40px 80px -50px rgba(8,29,41,.55)}
+.facts li{position:relative;padding-inline-start:14px}
+.facts li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--sky)}
+
+/* ---------- faq ---------- */
+.faq details{transition:border-color .22s var(--ease),box-shadow .22s var(--ease),background-color .22s var(--ease)}
+.faq details:hover{border-color:var(--line-2)}
+.faq details[open]{box-shadow:var(--shadow-s)}
+
+/* ---------- tables / prose ---------- */
+.prose p,.prose li{line-height:1.95}
+
+/* ---------- footer ---------- */
+.foot{background:linear-gradient(180deg,#0a2434,#081d29)}
+
+/* ---------- back to top + scroll progress (بيتضافوا بالجافاسكريبت) ---------- */
+.ps-progress{position:fixed;inset-inline:0;top:0;height:3px;z-index:120;background:transparent;pointer-events:none}
+.ps-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sky),var(--blue));transition:width .12s linear}
+.ps-top{position:fixed;inset-inline-start:16px;bottom:88px;z-index:70;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:rgba(255,255,255,.96);backdrop-filter:blur(8px);color:var(--blue);display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--shadow-s);transition:transform .2s var(--ease),opacity .2s var(--ease)}
+.ps-top.show{display:flex}
+.ps-top:hover{transform:translateY(-3px);border-color:var(--blue)}
+@media(min-width:761px){.ps-top{bottom:26px;inset-inline-start:26px}}
+
+/* ---------- motion ---------- */
+.reveal{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .card:hover,.btn:hover{transform:none}
+}
+
+/* ---------- mobile polish ---------- */
+@media(max-width:760px){
+  .head-in{padding-block:10px}
+  .nav{gap:16px;font-size:.84rem}
+  .card{padding:20px}
+  .hero-card{border-radius:22px}
+  .sec{padding-block:clamp(40px,9vw,64px)}
+  .btn{padding:.95em 1.3em}
+  .ps-top{width:42px;height:42px;bottom:96px}
+}
+
+/* ---------- بلوكات أماكن الصور ---------- */
+.imgph{position:relative;display:grid;place-items:center;gap:6px;text-align:center;border:1px dashed var(--line-2);border-radius:var(--r);background:
+  radial-gradient(120% 120% at 50% 0%,#f2fafd 0%,#fff 60%);color:#6b8695;padding:clamp(18px,3vw,26px);min-height:150px}
+.imgph svg{opacity:.55}
+.imgph b{font-size:.9rem;color:var(--ink-2);font-weight:600}
+.imgph small{font-size:.78rem;line-height:1.6;max-width:26ch}
+.imgph.wide{min-height:clamp(190px,26vw,300px)}
+
+/* ---------- رحلة المريض ---------- */
+.steps{display:grid;gap:14px;grid-template-columns:repeat(4,1fr);counter-reset:s}
+.steps .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 20px;box-shadow:var(--shadow-s);transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease)}
+.steps .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.steps .step::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:18px;top:-14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#1189ba,var(--blue));color:#fff;font-size:.85rem;font-weight:700;box-shadow:0 8px 18px -12px rgba(11,111,156,.9)}
+.steps .step h3{font-size:1rem;margin:4px 0 6px}
+.steps .step p{font-size:.9rem;color:var(--muted);line-height:1.75;margin:0}
+@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+
+/* ---------- أزرار عائمة: اتصال + واتساب على الموبايل ---------- */
+.ps-call,.ps-wa-m{position:fixed;inset-inline-end:16px;z-index:72;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;text-decoration:none;box-shadow:0 16px 32px -16px rgba(8,29,41,.6);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.ps-call{background:#fff;color:var(--blue);border:1.5px solid var(--line-2)}
+.ps-call:hover{transform:translateY(-2px);border-color:var(--blue)}
+.ps-wa-m{background:var(--wa);color:#fff;display:none}
+@media(min-width:761px){
+  .ps-call{bottom:86px;width:48px;height:48px}
+  .ps-wa-m{display:none !important}
+}
+@media(max-width:760px){
+  .ps-call{bottom:calc(76px + env(safe-area-inset-bottom) + 74px);width:46px;height:46px}
+  .ps-wa-m{display:grid;bottom:calc(76px + env(safe-area-inset-bottom) + 14px);width:52px;height:52px}
+}
+
+/* ---------- الحجز متعدد الخطوات ---------- */
+.bprog{display:flex;gap:6px;margin:16px 0 8px}
+.bprog .dot{flex:1;height:5px;border-radius:99px;background:var(--line);transition:background-color .3s var(--ease)}
+.bprog .dot.on{background:linear-gradient(90deg,var(--sky),var(--blue))}
+.bstep-label{font-size:.82rem;color:var(--muted);margin:0 0 14px;font-weight:600}
+.bstep{animation:bsIn .28s var(--ease)}
+@keyframes bsIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.bnav{display:flex;gap:10px;margin-top:6px}
+.bnav .btn{flex:1}
+.bsum{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.bsum-list{margin:0;display:grid;gap:8px}
+.bsum-list div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.bsum-list div:last-child{border-bottom:0;padding-bottom:0}
+.bsum-list dt{color:var(--muted);font-size:.85rem;margin:0}
+.bsum-list dd{margin:0;font-weight:600;font-size:.9rem;text-align:end}
+[hidden]{display:none !important}
+.bnav{flex-wrap:wrap}
+.bnav .btn{flex:1 1 0;min-width:0;white-space:normal;text-align:center;line-height:1.3}
+
+/* ---------- صور ---------- */
+.hero-media{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -55px rgba(8,29,41,.6);background:var(--bg-3)}
+.hero-media img{width:100%;height:auto;display:block;aspect-ratio:1440/1000;object-fit:cover}
+.imgcap{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(8,29,41,.62);color:#fff;font-size:.7rem;padding:4px 10px;border-radius:99px;letter-spacing:.2px}
+.quickbook{max-width:640px;margin-inline:auto}
+.galimg{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-s);transition:transform .28s var(--ease),box-shadow .28s var(--ease)}
+.galimg:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.galimg img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.galimg figcaption{font-size:.76rem;color:var(--muted);padding:9px 12px;border-top:1px solid var(--line);text-align:center}
+.member .mimg{width:100%;height:auto;display:block;aspect-ratio:600/760;object-fit:cover;border-radius:14px}
+.gal button img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:14px}
+
+/* ---------- مراحل العلاج داخل صفحات الخدمات ---------- */
+.prose .steps{margin-top:30px;grid-template-columns:repeat(2,1fr)}
+@media(max-width:600px){.prose .steps{grid-template-columns:1fr}}
+
+/* ---------- زرار تبديل اللغة ---------- */
+.nav .lang{font-weight:700;color:var(--blue);border:1px solid var(--line-2);border-radius:999px;padding:4px 12px;line-height:1.6}
+.nav .lang:hover{background:var(--blue-soft);border-color:var(--blue)}
+@media(max-width:980px){.nav .lang{margin-top:6px}}
+@media(max-width:980px){
+  .nav .lang{display:inline-flex;align-items:center;margin-top:0;order:-1}
+}
+
+/* تثبيت ارتفاع الهيدر قبل تحميل الخط لمنع انزياح المحتوى (CLS) */
+.brand-text strong{line-height:1.3}
+.brand-text small{line-height:1.3}
+.nav a{line-height:26px}
+@media(max-width:980px){
+  .demo-bar{min-height:2.9em}
+  .head-in{min-height:0}
+  .nav{min-height:32px}
+}
+
+/* إصلاح تجاوز أفقي: لينك التخطي كان بيزق الصفحة 9999px في الاتجاه العربي */
+.skip{inset-inline-start:12px;left:auto;top:-120px}
+.skip:focus{top:12px;inset-inline-start:12px}
+/* منع الناف بار إنه يوسّع الصفحة على المقاسات المتوسطة */
+.nav{min-width:0}
+/* الناف بار بين 761 و980 كان أوسع من الشاشة، فهنستعمل نفس سلوك الموبايل: سطر واحد بيتسحب أفقيًا */
+@media(max-width:980px){
+  .head-in{flex-wrap:wrap;row-gap:0}
+  .nav{order:3;width:100%;margin:0;padding:6px 0 8px;overflow-x:auto;flex-wrap:nowrap;min-width:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+}
+
+/* عنوان h2 بشكل h3: ترتيب الهيدنجز يبقى صح من غير ما يتغير الشكل */
+.as-h3{font-size:1.06rem;font-weight:600;letter-spacing:-.2px;line-height:1.4}
+@media(max-width:600px){.as-h3{font-size:1rem}}
+
+/* ===== زرار قائمة الموبايل ===== */
+.nav-toggle{display:none}
+@media(max-width:980px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:7px;order:-2;flex:none;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:6px 13px;font:inherit;font-size:.86rem;font-weight:700;color:var(--blue);cursor:pointer}
+  .nav-toggle:focus-visible{outline:3px solid rgba(46,168,205,.45);outline-offset:3px}
+  .nav.nav-open{flex-wrap:wrap;overflow:visible;flex-direction:column;align-items:stretch;gap:0;padding-top:4px}
+  .nav.nav-open a{padding:12px 2px;border-bottom:1px solid var(--line);font-size:.95rem}
+  .nav.nav-open .lang{align-self:flex-start;margin:0 0 10px}
+  .nav.nav-open .nav-toggle{align-self:flex-start;margin-bottom:10px}
+}
+
+/* ===== شاشة الافتتاحية (الرئيسية بس) ===== */
+.splash{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#0B6F9C;opacity:1;visibility:visible;transition:opacity .3s ease,visibility .3s ease}
+.splash .mark{width:min(76vw,360px);height:auto;overflow:visible}
+.splash-letters{animation:psHit .20s ease-out .30s both}
+.splash-tooth{animation:psSlide .34s cubic-bezier(.18,.9,.25,1) both}
+@keyframes psSlide{0%{transform:translateX(-900px) rotate(-10deg)}72%{transform:translateX(0) rotate(0)}86%{transform:translateX(-6px)}100%{transform:translateX(0)}}
+@keyframes psHit{0%{transform:translateX(0)}45%{transform:translateX(7px)}100%{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.splash-letters,.splash-tooth{animation:none!important}}
+/* ---------- اللوجو النصي PEARL SMILE ---------- */
+.brand-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.brand>svg{display:none}
+.brand:not(:has(.brand-logo))::before{content:"";display:block;width:176px;height:47px;background:url(logo-wordmark.svg) no-repeat center/contain}
+.brand-logo{display:block;width:176px;height:auto}
+.foot p:has(> strong[style*="color:#fff"])>strong{display:none}
+.foot p:has(> strong[style*="color:#fff"])::before{content:"";display:block;width:150px;height:40px;margin:2px 0 8px;background:url(logo-wordmark-white.svg) no-repeat left center/contain}
+.foot-logo{display:block;width:150px;height:auto;margin:2px 0 8px}
+@media(max-width:761px){.brand-logo,.brand:not(:has(.brand-logo))::before{width:150px;height:40px}}
+@media(max-width:380px){.brand-logo,.brand:not(:has(.brand-logo))::before{width:130px;height:35px}}
