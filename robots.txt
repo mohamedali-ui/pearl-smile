@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamedali-ui.github.io/mohamed-ali/demo-clinic/sitemap.xml
