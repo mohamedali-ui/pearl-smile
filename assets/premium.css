@@ -294,3 +294,7 @@ p{text-wrap:pretty}
 .gal button{min-width:0;overflow:hidden}
 .gal button img{width:100%;max-width:100%;height:auto}
 @media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- قسم الآراء: يبعد عن الهيدر الثابت لما تتقرأ كـ anchor ---------- */
+#reviews{scroll-margin-top:140px;padding-block-start:clamp(64px,10vw,110px)}
+@media(max-width:600px){#reviews{scroll-margin-top:150px;padding-block-start:clamp(76px,14vw,110px)}}
