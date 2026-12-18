@@ -1,3 +1,34 @@
+/* ===== طبقة الحركة: بتحمّل cine.css وبعدها cine.js (اختيارية تمامًا) ===== */
+(function () {
+  'use strict';
+  try {
+    var s = document.currentScript, i, all;
+    if (!s || !s.src) {
+      all = document.getElementsByTagName('script');
+      for (i = all.length - 1; i >= 0; i--) { if (/site\.js/.test(all[i].src || '')) { s = all[i]; break; } }
+    }
+    var base = (s && s.src) ? s.src.replace(/site\.js[^\/]*$/, '') : 'assets/';
+    if (document.getElementById('cineCss')) return;
+    var done = false;
+    function injectJs() {
+      if (done) return;
+      done = true;
+      var js = document.createElement('script');
+      js.src = base + 'cine.js';
+      js.defer = true;
+      document.head.appendChild(js);
+    }
+    var link = document.createElement('link');
+    link.id = 'cineCss';
+    link.rel = 'stylesheet';
+    link.href = base + 'cine.css';
+    link.onload = injectJs;
+    link.onerror = injectJs;
+    document.head.appendChild(link);
+    setTimeout(injectJs, 1500);
+  } catch (e) {}
+})();
+
 /* Pearl Smile · سلوكيات بسيطة: شريط تقدم القراءة + زر الرجوع لأعلى.
    مفيش أي اعتماد على مكتبات، ومفيش أي تعديل على محتوى الصفحة. */
 (function () {
