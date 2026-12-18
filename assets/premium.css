@@ -298,3 +298,9 @@ p{text-wrap:pretty}
 /* ---------- قسم الآراء: يبعد عن الهيدر الثابت لما تتقرأ كـ anchor ---------- */
 #reviews{scroll-margin-top:140px;padding-block-start:clamp(64px,10vw,110px)}
 @media(max-width:600px){#reviews{scroll-margin-top:150px;padding-block-start:clamp(76px,14vw,110px)}}
+
+/* ---------- إخفاء الأزرار العائمة وهي فوق قسم الآراء ---------- */
+.ps-call,.ps-wa-m,.ps-top,.fab{transition:opacity .28s var(--ease),transform .28s var(--ease)}
+html.cine-quiet .ps-call,html.cine-quiet .ps-wa-m,html.cine-quiet .ps-top,html.cine-quiet .fab{
+  opacity:0;transform:translateY(12px);pointer-events:none;
+}

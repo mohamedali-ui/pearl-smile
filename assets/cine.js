@@ -341,6 +341,19 @@
     else nav.appendChild(box);
   }
 
+
+  /* الأزرار العائمة تختفي وهي فوق قسم الآراء وترجع بعده */
+  function quietZone() {
+    var sec = document.getElementById('reviews');
+    if (!sec || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        root.classList.toggle('cine-quiet', entries[i].isIntersecting && entries[i].intersectionRatio >= 0.08);
+      }
+    }, { threshold: [0, 0.08, 0.25, 0.5] });
+    io.observe(sec);
+  }
+
   /* ======================================================================
      6) ستارة بين الصفحات
      ====================================================================== */
@@ -435,6 +448,7 @@
     try { langToggle(); } catch (e) {}
     try { initVeil(); } catch (e) {}
     try { magnet(); } catch (e) {}
+    try { quietZone(); } catch (e) {}
     try { heroLife(); } catch (e) {}
     try { heroParallax(); } catch (e) {}
 
