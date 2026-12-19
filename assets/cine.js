@@ -220,9 +220,9 @@
         '<svg class="ci-tooth" viewBox="6 -8 88 100" aria-hidden="true">' +
           '<defs>' +
             '<linearGradient id="ciEn" x1="0.05" y1="0.1" x2="1" y2="0.55">' +
-              '<stop offset="0" stop-color="#ffffff"/>' +
-              '<stop offset="0.22" stop-color="#f4fbfe"/>' +
-              '<stop offset="0.48" stop-color="#dff1f8"/>' +
+              '<stop offset="0" stop-color="#fffdf7"/>' +
+              '<stop offset="0.2" stop-color="#fbf7ec"/>' +
+              '<stop offset="0.44" stop-color="#e6f0f2"/>' +
               '<stop offset="0.62" stop-color="#c6dfea"/>' +
               '<stop offset="0.82" stop-color="#a3c6d6"/>' +
               '<stop offset="1" stop-color="#82a8bd"/>' +
@@ -237,19 +237,20 @@
               '<stop offset="0.72" stop-color="#1d4c60" stop-opacity="0.14"/>' +
               '<stop offset="1" stop-color="#16414f" stop-opacity="0.42"/>' +
             '</linearGradient>' +
-            '<radialGradient id="ciWm" cx="0.9" cy="0.86" r="0.26">' +
-              '<stop offset="0" stop-color="#f0cf9c" stop-opacity="0.5"/>' +
-              '<stop offset="0.55" stop-color="#e9c48e" stop-opacity="0.16"/>' +
+            '<radialGradient id="ciWm" cx="0.93" cy="0.8" r="0.24">' +
+              '<stop offset="0" stop-color="#f3cd92" stop-opacity="0.5"/>' +
+              '<stop offset="0.5" stop-color="#e9c48e" stop-opacity="0.16"/>' +
               '<stop offset="1" stop-color="#e9c48e" stop-opacity="0"/>' +
             '</radialGradient>' +
             '<radialGradient id="ciNotch" cx="0.5" cy="0.74" r="0.22">' +
               '<stop offset="0" stop-color="#2f6d87" stop-opacity="0.20"/>' +
               '<stop offset="1" stop-color="#2f6d87" stop-opacity="0"/>' +
             '</radialGradient>' +
-            '<linearGradient id="ciRm" x1="0.05" y1="0" x2="0.85" y2="1">' +
+            '<linearGradient id="ciRm" x1="0.05" y1="0" x2="0.8" y2="1">' +
               '<stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>' +
-              '<stop offset="0.38" stop-color="#d6f5ff" stop-opacity="0.5"/>' +
-              '<stop offset="1" stop-color="#2f86a3" stop-opacity="0.75"/>' +
+              '<stop offset="0.34" stop-color="#d6f5ff" stop-opacity="0.5"/>' +
+              '<stop offset="0.72" stop-color="#2f86a3" stop-opacity="0.7"/>' +
+              '<stop offset="1" stop-color="#e8c48f" stop-opacity="0.85"/>' +
             '</linearGradient>' +
             '<clipPath id="ciCl"><path d="' + TOOTH_D + '"/></clipPath>' +
           '</defs>' +
