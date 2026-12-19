@@ -44,13 +44,27 @@ html.cine-lock,html.cine-lock body{overflow:hidden}
 }
 @keyframes ciDraw{to{stroke-dashoffset:0}}
 
-.ci-pearl{
-  position:relative;width:30%;aspect-ratio:1/1;border-radius:50%;opacity:0;transform:scale(.55);
-  background:
-    radial-gradient(circle at 30% 24%,rgba(255,255,255,.98) 0%,rgba(238,251,255,.9) 12%,rgba(255,255,255,0) 34%),
-    radial-gradient(circle at 34% 30%,#ffffff 0%,#e6f7fd 20%,#a9ddee 46%,#5aa6c4 72%,#23596f 92%,#12333f 100%);
-  box-shadow:0 0 46px 10px rgba(120,205,235,.30),0 0 120px 34px rgba(63,182,217,.14),inset -8px -10px 22px rgba(4,18,27,.42),inset 7px 9px 20px rgba(255,255,255,.28);
+/* السن: نفس شكل السن اللي في اللوجو، بمينا لامع وظل تيل وذهب */
+.ci-tooth{
+  position:relative;width:min(34vw,168px);height:auto;overflow:visible;
+  filter:drop-shadow(0 8px 18px rgba(4,18,27,.45)) drop-shadow(0 0 16px rgba(120,225,245,.30));
+  opacity:0;transform:scale(.55);
   animation:ciPearl 1.5s var(--cine-ease) 1.02s forwards;
+}
+.ci-glint{filter:blur(2.4px)}
+.ci-glint2{filter:blur(.6px)}
+
+/* اللوك أب: الاسم الإنجليزي (نفس ووردمارك الموقع) وتحته الاسم العربي أصغر */
+.ci-lock{
+  width:min(66vw,272px);height:auto;overflow:visible;
+  margin-top:clamp(16px,3vw,24px);
+  opacity:0;transform:translateY(12px);
+  animation:ciUp .95s var(--cine-ease) 1.15s forwards;
+}
+.ci-ar{
+  display:block;margin-top:10px;font-size:.86rem;letter-spacing:.01em;color:#9ec9d9;
+  opacity:0;transform:translateY(8px);
+  animation:ciUp .9s var(--cine-ease) 1.42s forwards;
 }
 @keyframes ciPearl{to{opacity:1;transform:scale(1)}}
 
@@ -154,9 +168,9 @@ html.cine-lock,html.cine-lock body{overflow:hidden}
 /* ---------- 7) إيقاف الحركة ---------- */
 @media(prefers-reduced-motion:reduce){
   .cine-intro{display:none !important}
-  .ci-ring circle,.ci-underline path,.ci-pearl,.ci-word b,.ci-word em,.ci-glow,.ci-sweep{animation:none !important}
+  .ci-ring circle,.ci-underline path,.ci-tooth,.ci-lock,.ci-ar,.ci-glow,.ci-sweep{animation:none !important}
   .ci-ring circle,.ci-underline path{stroke-dashoffset:0 !important}
-  .ci-pearl,.ci-word b,.ci-word em{opacity:1 !important;transform:none !important}
+  .ci-tooth,.ci-lock,.ci-ar{opacity:1 !important;transform:none !important}
   .cw-i{transform:none !important;transition:none !important}
   .cine-veil{display:none !important}
   .cine-revealed .hero-media,.cine-revealed .hero-media .imgcap,

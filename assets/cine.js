@@ -203,6 +203,9 @@
     if (skipped) Snd.whoosh();
   }
 
+  var TOOTH_D = 'M50,0 C71,0 88,14 88,33 C88,45 83,52 80,60 C77,70 78,84 71,84 C64,84 63,69 60,61 C57,55 43,55 40,61 C37,69 36,84 29,84 C22,84 23,70 20,60 C17,52 12,45 12,33 C12,14 29,0 50,0 Z';
+  var MARK_UP = '<g fill="#FFFFFF"><path d="M326 268H209V0H69V698H326Q407 698 464.0 670.0Q521 642 549.5 593.0Q578 544 578 482Q578 426 551.5 377.0Q525 328 468.5 298.0Q412 268 326 268ZM434 482Q434 584 320 584H209V381H320Q378 381 406.0 407.5Q434 434 434 482Z" transform="translate(0.00,0) scale(0.10000,-0.10000)"/><path d="M580 235H175Q180 175 217.0 141.0Q254 107 308 107Q386 107 419 174H570Q546 94 478.0 42.5Q410 -9 311 -9Q231 -9 167.5 26.5Q104 62 68.5 127.0Q33 192 33 277Q33 363 68.0 428.0Q103 493 166.0 528.0Q229 563 311 563Q390 563 452.5 529.0Q515 495 549.5 432.5Q584 370 584 289Q584 259 580 235ZM439 329Q438 383 400.0 415.5Q362 448 307 448Q255 448 219.5 416.5Q184 385 176 329Z" transform="translate(61.30,0) scale(0.10000,-0.10000)"/><path d="M286 563Q348 563 394.5 538.0Q441 513 469 475V554H610V0H469V81Q442 42 394.5 16.5Q347 -9 285 -9Q215 -9 157.5 27.0Q100 63 66.5 128.5Q33 194 33 279Q33 363 66.5 428.0Q100 493 157.5 528.0Q215 563 286 563ZM322 440Q283 440 250.0 421.0Q217 402 196.5 365.5Q176 329 176 279Q176 229 196.5 191.5Q217 154 250.5 134.0Q284 114 322 114Q361 114 395.0 133.5Q429 153 449.0 189.5Q469 226 469 277Q469 328 449.0 364.5Q429 401 395.0 420.5Q361 440 322 440Z" transform="translate(123.50,0) scale(0.10000,-0.10000)"/><path d="M379 562V415H342Q276 415 242.5 384.0Q209 353 209 276V0H69V554H209V468Q236 512 279.5 537.0Q323 562 379 562Z" transform="translate(191.80,0) scale(0.10000,-0.10000)"/><path d="M209 740V0H69V740Z" transform="translate(232.70,0) scale(0.10000,-0.10000)"/><path d="M51 201H201Q204 158 231.5 133.0Q259 108 307 108Q356 108 384.0 131.5Q412 155 412 193Q412 224 393.0 244.0Q374 264 345.5 275.5Q317 287 267 301Q199 321 156.5 340.5Q114 360 83.5 399.5Q53 439 53 505Q53 567 84.0 613.0Q115 659 171.0 683.5Q227 708 299 708Q407 708 474.5 655.5Q542 603 549 509H395Q393 545 364.5 568.5Q336 592 289 592Q248 592 223.5 571.0Q199 550 199 510Q199 482 217.5 463.5Q236 445 263.5 433.5Q291 422 341 407Q409 387 452.0 367.0Q495 347 526.0 307.0Q557 267 557 202Q557 146 528.0 98.0Q499 50 443.0 21.5Q387 -7 310 -7Q237 -7 178.5 18.0Q120 43 86.0 90.0Q52 137 51 201Z" transform="translate(285.30,0) scale(0.10000,-0.10000)"/><path d="M984 325V0H844V306Q844 371 811.0 405.5Q778 440 721 440Q664 440 630.5 405.5Q597 371 597 306V0H457V306Q457 371 424.0 405.5Q391 440 334 440Q276 440 242.5 405.5Q209 371 209 306V0H69V554H209V487Q236 522 278.5 542.0Q321 562 372 562Q437 562 488.0 534.5Q539 507 567 456Q594 504 645.5 533.0Q697 562 757 562Q859 562 921.5 499.5Q984 437 984 325Z" transform="translate(346.70,0) scale(0.10000,-0.10000)"/><path d="M215 554V0H75V554Z" transform="translate(451.50,0) scale(0.10000,-0.10000)"/><path d="M209 740V0H69V740Z" transform="translate(481.00,0) scale(0.10000,-0.10000)"/><path d="M580 235H175Q180 175 217.0 141.0Q254 107 308 107Q386 107 419 174H570Q546 94 478.0 42.5Q410 -9 311 -9Q231 -9 167.5 26.5Q104 62 68.5 127.0Q33 192 33 277Q33 363 68.0 428.0Q103 493 166.0 528.0Q229 563 311 563Q390 563 452.5 529.0Q515 495 549.5 432.5Q584 370 584 289Q584 259 580 235ZM439 329Q438 383 400.0 415.5Q362 448 307 448Q255 448 219.5 416.5Q184 385 176 329Z" transform="translate(509.30,0) scale(0.10000,-0.10000)"/></g><path d="M50,0 C71,0 88,14 88,33 C88,45 83,52 80,60 C77,70 78,84 71,84 C64,84 63,69 60,61 C57,55 43,55 40,61 C37,69 36,84 29,84 C22,84 23,70 20,60 C17,52 12,45 12,33 C12,14 29,0 50,0 Z" transform="translate(453.93,-95.10) scale(0.24150,0.25000)" fill="#FFFFFF"/><path d="M68.5,19.0 Q285.5,41.0 502.5,19.0" fill="none" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round"/>';
+
   function buildIntro(el) {
     var stage = $('.ci-stage', el) || el;
     var brand = isEn ? 'Pearl Smile' : 'بيرل سمايل';
@@ -214,10 +217,56 @@
         '<svg class="ci-ring" viewBox="0 0 200 200" aria-hidden="true">' +
           '<circle cx="100" cy="100" r="78"/>' +
         '</svg>' +
-        '<div class="ci-pearl"></div>' +
+        '<svg class="ci-tooth" viewBox="6 -8 88 100" aria-hidden="true">' +
+          '<defs>' +
+            '<linearGradient id="ciEn" x1="0.05" y1="0.1" x2="1" y2="0.55">' +
+              '<stop offset="0" stop-color="#ffffff"/>' +
+              '<stop offset="0.22" stop-color="#f4fbfe"/>' +
+              '<stop offset="0.48" stop-color="#dff1f8"/>' +
+              '<stop offset="0.62" stop-color="#c6dfea"/>' +
+              '<stop offset="0.82" stop-color="#a3c6d6"/>' +
+              '<stop offset="1" stop-color="#82a8bd"/>' +
+            '</linearGradient>' +
+            '<radialGradient id="ciSh" cx="0.3" cy="0.16" r="0.52">' +
+              '<stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>' +
+              '<stop offset="0.5" stop-color="#ffffff" stop-opacity="0.18"/>' +
+              '<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>' +
+            '</radialGradient>' +
+            '<linearGradient id="ciEdge" x1="0" y1="0" x2="1" y2="0.12">' +
+              '<stop offset="0.34" stop-color="#1d4c60" stop-opacity="0"/>' +
+              '<stop offset="0.72" stop-color="#1d4c60" stop-opacity="0.14"/>' +
+              '<stop offset="1" stop-color="#16414f" stop-opacity="0.42"/>' +
+            '</linearGradient>' +
+            '<radialGradient id="ciWm" cx="0.9" cy="0.86" r="0.26">' +
+              '<stop offset="0" stop-color="#f0cf9c" stop-opacity="0.5"/>' +
+              '<stop offset="0.55" stop-color="#e9c48e" stop-opacity="0.16"/>' +
+              '<stop offset="1" stop-color="#e9c48e" stop-opacity="0"/>' +
+            '</radialGradient>' +
+            '<radialGradient id="ciNotch" cx="0.5" cy="0.74" r="0.22">' +
+              '<stop offset="0" stop-color="#2f6d87" stop-opacity="0.20"/>' +
+              '<stop offset="1" stop-color="#2f6d87" stop-opacity="0"/>' +
+            '</radialGradient>' +
+            '<linearGradient id="ciRm" x1="0.05" y1="0" x2="0.85" y2="1">' +
+              '<stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>' +
+              '<stop offset="0.38" stop-color="#d6f5ff" stop-opacity="0.5"/>' +
+              '<stop offset="1" stop-color="#2f86a3" stop-opacity="0.75"/>' +
+            '</linearGradient>' +
+            '<clipPath id="ciCl"><path d="' + TOOTH_D + '"/></clipPath>' +
+          '</defs>' +
+          '<path d="' + TOOTH_D + '" fill="url(#ciEn)"/>' +
+          '<g clip-path="url(#ciCl)">' +
+            '<rect x="6" y="-8" width="88" height="100" fill="url(#ciSh)"/>' +
+            '<rect x="6" y="-8" width="88" height="100" fill="url(#ciEdge)"/>' +
+            '<rect x="6" y="-8" width="88" height="100" fill="url(#ciWm)"/>' +
+            '<rect x="6" y="-8" width="88" height="100" fill="url(#ciNotch)"/>' +
+            '<ellipse class="ci-glint" cx="36" cy="26" rx="15" ry="9" fill="#5d8ba3" opacity="0.16"/>' +
+            '<ellipse class="ci-glint2" cx="31" cy="17" rx="10" ry="4" transform="rotate(-26 31 17)" fill="#ffffff" opacity="1"/>' +
+          '</g>' +
+          '<path d="' + TOOTH_D + '" fill="none" stroke="url(#ciRm)" stroke-width="1.15"/>' +
+        '</svg>' +
       '</div>' +
-      '<div class="ci-word"><b>' + brand + '</b><em>' + latin + '</em></div>' +
-      '<svg class="ci-underline" viewBox="0 0 300 24" aria-hidden="true"><path d="M6,5 Q150,27 294,5"/></svg>' +
+      '<svg class="ci-lock" viewBox="0 -103.1 573.0 154.1" role="img" aria-label="Pearl Smile"><g fill="#ffffff">' + MARK_UP + '</g></svg>' +
+      '<span class="ci-ar">بيرل سمايل</span>' +
       '<div class="ci-sweep"></div>' +
       '<button class="ci-skip" type="button">' + skip + '</button>';
   }
